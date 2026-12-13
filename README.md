@@ -1,18 +1,21 @@
+<div align="center">
+
 # Northstar Finance
 
-Production-style personal finance web app for young professionals, built with Next.js 16, React 19, and Tailwind CSS 4. It supports both real Supabase-backed flows and a local machine-only mode for easy demos.
+**A personal finance app for young professionals: track expenses, plan savings goals and see a financial wellness score.**
 
-![Personal Finance](https://img.shields.io/badge/Domain-Personal%20Finance-14b8a6?style=for-the-badge)
-![Dashboard](https://img.shields.io/badge/Product-Finance%20Dashboard-0f172a?style=for-the-badge)
-![App Router](https://img.shields.io/badge/Next.js-App%20Router-111827?style=for-the-badge&logo=next.js&logoColor=white)
-![Responsive UI](https://img.shields.io/badge/UI-Responsive%20Design-38bdf8?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-19-149eca?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Auth%20%26%20Database-3ecf8e?style=flat-square&logo=supabase&logoColor=white)
+![Recharts](https://img.shields.io/badge/Charts-Recharts-22c55e?style=flat-square)
 
-![Next.js 16](https://img.shields.io/badge/Next.js-16-000000?logo=next.js&logoColor=white)
-![React 19](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
-![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-Auth%20%26%20Database-3ecf8e?logo=supabase&logoColor=white)
-![Recharts](https://img.shields.io/badge/Charts-Recharts-22c55e)
+[Features](#features) · [Architecture](#architecture) · [Tech stack](#tech-stack) · [Local setup](#local-setup) · [Local mode](#local-mode)
+
+</div>
+
+Northstar Finance is a production-style web app built with Next.js 16, React 19 and Tailwind CSS 4. It supports both real Supabase-backed flows and a local machine-only mode, so you can try it without any account.
 
 ## Project Snapshot
 
@@ -167,7 +170,7 @@ npm run build
 
 Node 20 or Node 22 is recommended. The current dependency set may emit engine warnings on Node 23 even though the app still installs.
 
-## Profiles
+## Author
 
 - GitHub: [MacharlaNagamanojreddy](https://github.com/MacharlaNagamanojreddy)
-- LinkedIn: [Manoj Reddy Macharla](https://www.linkedin.com/in/manoj-reddy-macharla-8a9888258/)
+- LinkedIn: [Manoj Reddy](https://www.linkedin.com/in/nagamanoj-reddy-8a9888258/)
