@@ -136,3 +136,7 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000
 ## Author
 
 **Macharla Naga Manoj Reddy** · [GitHub](https://github.com/MacharlaNagamanojreddy) · [LinkedIn](https://www.linkedin.com/in/nagamanoj-reddy-8a9888258/)
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Macharla Naga Manoj Reddy.
